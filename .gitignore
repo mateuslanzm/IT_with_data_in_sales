@@ -1,0 +1,42 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Ignore temporary files
+*.tmp
+*.temp
+*.log
+.cache/
+
+# Ignore build artifacts
+dist/
+build/
+*.pyc
+__pycache__/
+node_modules/
+.venv/
+venv/
+env/
+
+# Ignore sensitive files
+.env
+.env.local
+*.key
+*.pem
+secrets/
+credentials/
+config/local.config
+
+# Ignore OS generated files
+.Trash-*
+ehthumbs.db
+Desktop.ini
